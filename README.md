@@ -16,7 +16,7 @@ Everything here is free to use when you write about Teleplay: articles, reviews,
 
 ## Longer description
 
-> Teleplay is an AI game maker. Create playable worlds with a sentence: describe a game, and about half an hour later you play it in your browser, in 2D or 3D (beta). A bot plays every game before it reaches you, so what you get starts, can be won and can be lost. Games come with their own art, music and sound. Send a link and 2 to 4 friends join the same game, no install and no account to play. Change it by chatting: harder, a new level, a different hero.
+> Teleplay is an AI game maker. Create playable worlds with a sentence: describe a game, and about half an hour later you play it in your browser, in 2D, 2.5D or 3D. A bot plays every game before it reaches you, so what you get starts, can be won and can be lost. Games come with their own art, music and sound. Send a link and 2 to 4 friends join the same game, no install and no account to play. Change it by chatting: harder, a new level, a different hero.
 
 ## Türkçe
 
@@ -66,7 +66,7 @@ Headlines are set in **Space Grotesk**, body text in **Inter**.
 | Website | [teleplay.ai](https://www.teleplay.ai) |
 | Company | Electrica, Inc. |
 | Category | Games, game development, no-code |
-| Languages | English, Turkish |
+| Languages | The site is available in 13 languages |
 | Ages | 13 and up |
 
 Teleplay is not the TV-script, short-drama or streaming tool that shares the name.
